@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+
+/*
+@theme {
+  --color-change: #134123;
+}
+
+@layer base{
+  h1{
+    @apply text-base font-medium tracking-tight text-red-900 dark:text-shadow-white
+  }
+}
+
+@layer components{
+  .custom-btn{
+    background-color: red;
+    color: white;
+    padding: 0.25rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 2px 2px 7px;
+    transition: 0.4s;
+    cursor: pointer;
+  } 
+  .card{
+    @apply m-10 rounded-lg bg-white py-8 px-6 shadow-xl ring-2
+    ring-slate-900/5 dark:bg-black 
+  }
+
+}
+@utility flex-center{
+  @apply flex justify-center items-center;
+}
+*/
+@layer utilities{
+  
+  .animate-in {
+    animation-fill-mode: both;
+  }
+
+  .slide-in-from-top{
+    animation-name:  slideInFromTop;
+  }
+
+  .duration-300{
+    animation-duration: 300ms;
+  }
+}
+
+  @keyframes slideInFromTop {
+    from{
+      opacity: 0;
+      transform: translateY(-1rem);
+    }
+    to{
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
