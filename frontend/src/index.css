@@ -59,13 +59,31 @@ html,body{
     }
   }
 
+  @keyframes slide-in{
+    0%{
+      transform: translateY(-20px);
+      opacity: 0;
+    }
+    50%{
+      opacity: 0.5;
+    }
+    100%{
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
   .animate-loading-bar{
     animation: loading 1s ease infinite;
   }
 
   .animate-blink{
     animation: blink 1s step-end infinite;
-
   }
+
+  .animate-slide-in{
+    animation: slide-in 1s ease;
+  }
+
 
 }
