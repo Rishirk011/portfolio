@@ -12,13 +12,13 @@ export default function Navbar(){
         <div className="w-full fixed z-50 top-0 backdrop-blur-lg bg-[rgba(10,10,10,0.5)] border-b border-white/10 shadow-md ">
             <div className="max-w-7xl mx-auto px-4">
                 <div className="flex justify-between items-center h-16">
-                    <div className="font-bold font-mono text-2xl ">
+                    <div className="font-bold font-mono text-2xl cursor-pointer">
                         Rishi<span className="text-red-400">Kesh K</span>
                     </div>
-                    <div className="hidden md:flex space-x-2 items-center text-md md:text-xl">
+                    <div className="hidden md:flex space-x-2 items-center text-md md:text-lg">
+                        <a href="" className="transition-colors duration-150 hover:text-blue-400">Home</a>
                         <a href="" className="transition-colors duration-150 hover:text-blue-400">About</a>
                         <a href="" className="transition-colors duration-150 hover:text-blue-400">Projects</a>
-                        <a href="" className="transition-colors duration-150 hover:text-blue-400">Skills and Education</a>
                         <a href="" className="transition-colors duration-150 hover:text-blue-400">Contact</a>
                     </div>
                     <span className="me-1 md:hidden">
@@ -28,10 +28,10 @@ export default function Navbar(){
                         }
                     </span>
                 </div>
-                <div className={`${isOpen?"flex flex-col mx-auto px-3 justify-around":"hidden"} md:hidden mb-4 space-y-2 border-t border-gray-800 pt-2 animate-slide-in`}>
+                <div className={`${isOpen?"flex flex-col mx-auto px-3 justify-around":"hidden"} md:hidden mb-4 space-2 border-t border-gray-800 pt-2 animate-slide-in`}>
+                    <a href="" className="transition-colors duration-150 hover:text-blue-400 text-lg" onClick={handleOpen}>Home</a>
                     <a href="" className="transition-colors duration-150 hover:text-blue-400 text-lg" onClick={handleOpen}>About</a>
                     <a href="" className="transition-colors duration-150 hover:text-blue-400 text-lg" onClick={handleOpen}>Projects</a>
-                    <a href="" className="transition-colors duration-150 hover:text-blue-400 text-lg" onClick={handleOpen}>Skills and Education</a>
                     <a href="" className="transition-colors duration-150 hover:text-blue-400 text-lg" onClick={handleOpen}>Contact</a>
                 </div>
             </div>
